@@ -1,4 +1,6 @@
-# Timothy Thomasson's Process Journal: CART 415 -- TANKS
+# Timothy Thomasson's Process Journal
+
+***
 
 ## January 11, 2018
 
