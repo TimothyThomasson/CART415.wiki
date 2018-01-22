@@ -28,7 +28,21 @@ I have the idea of making tanks but with Age of Empires monks. Both monks would 
 
 To try and reach some semblance of a modified game quickly, I decided to play around with the colour scheme a bit. 
 
+
+
+
+
 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 
+
+
+
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/pinkTank.JPG" width="518">
+</p>
+
+
+
+
 
 
 ## Entry #3: January 15, 2018.
