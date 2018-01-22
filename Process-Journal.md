@@ -36,4 +36,4 @@ Making the reference pages made me think of ways cinematic techniques can be int
  
 
 ## Entry #4: January 15, 2018.
-For my first more substantial change I am thinking of making a 'data mosh' Tank game. I am not sure if this fits into the camera / lighting component however. Maybe it is a broken camera? Maybe it is exploring digital camera techniques as opposed to film and the sort of compressions and glitches that can be formulated as a result.  [Example / Inspiration] (https://www.youtube.com/watch?v=Kj_-33PBvew&t=1s)
+For my first more substantial change I am thinking of making a 'data mosh' Tank game. I am not sure if this fits into the camera / lighting component however. Maybe it is a broken camera? Maybe it is exploring digital camera techniques as opposed to film and the sort of compressions and glitches that can be formulated as a result.  [Example / Inspiration](https://www.youtube.com/watch?v=Kj_-33PBvew&t=1s)
