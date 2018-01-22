@@ -22,7 +22,7 @@ I have the idea of making tanks but with Age of Empires monks. Both monks would 
 
 
 
-To start off by adding minor changes and to reach some semblance of a modified game quickly, I decided to play around with the colour scheme a bit. 
+To try and reach some semblance of a modified game quickly, I decided to play around with the colour scheme a bit. 
 
 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 💅🏻 
 
