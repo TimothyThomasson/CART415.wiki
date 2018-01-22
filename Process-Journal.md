@@ -28,5 +28,5 @@ To try and reach some semblance of a modified game quickly, I decided to play ar
 
 
 ## Entry #3: January 15, 2018.
-Making the reference pages made me think of ways specific film techniques can be integrated into a game. I like the idea of somehow making a game with the 'Zolly effect'. Maybe a dramatic Tanks game where the Zolly shot would be queued with dramatic music. -- not sure how this can work itself into gameplay...or if it even has to. I find the interaction / gameplay aspect hard to work with, maybe it doesn't even have to be present at all. 
+Making the reference pages made me think of ways cinematic techniques can be integrated into a game. I like the idea of somehow making a game with the 'Zolly effect'. Maybe a dramatic Tanks game where the Zolly shot would be queued with dramatic music. -- not sure how this can work itself into gameplay...or if it even has to. I find the interaction / gameplay aspect hard to work with, maybe it doesn't even have to be present at all. 
  
