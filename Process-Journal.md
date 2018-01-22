@@ -5,6 +5,11 @@
 ## Entry #1: January 13, 2018.
 The only project I have ever done and completed with Unity was from last year. I created about 400 different face models and  imported them into Unity. The 400 prefabs were randomly selected and swapped into the game object. Then I used a displacement shader from the Unity store on the Face object [DX11 Tessellation Displacement](https://www.assetstore.unity3d.com/en/#!/content/37322) and fed sound data from the computer's microphone into the amplitude parameter. So if someone made a noise, the randomly changing faces would get distorted...
 
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Faces.png" width="318">
+</p>
+
+
 I am excited to get to know Unity more, as the real time processing afforded by a game engine really intrigues me. Esp. for making fast animations -- not having to wait hours upon hours to render things. 
 
 
@@ -17,7 +22,6 @@ I have the idea of making tanks but with Age of Empires monks. Both monks would 
  
 <p align="center">
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/monk.png" width="98">
-
 </p>
 
 
