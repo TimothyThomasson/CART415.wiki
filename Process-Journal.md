@@ -34,3 +34,6 @@ To try and reach some semblance of a modified game quickly, I decided to play ar
 ## Entry #3: January 15, 2018.
 Making the reference pages made me think of ways cinematic techniques can be integrated into a game. I like the idea of somehow making a game with the 'Zolly effect'. Maybe a dramatic Tanks game where the Zolly shot would be queued with dramatic music. -- not sure how this can work itself into gameplay...or if it even has to. I find the interaction / gameplay aspect hard to work with, maybe it doesn't even have to be present at all. 
  
+
+## Entry #4: January 15, 2018.
+For my first more substantial change I am thinking of making a 'data mosh' Tank game. I am not sure if this fits into the camera / lighting component however. Maybe it is a broken camera? Maybe it is exploring digital camera techniques as opposed to film and the sort of compressions and glitches that can be formulated as a result. 
