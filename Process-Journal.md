@@ -41,3 +41,6 @@ For my first more substantial change I am thinking of making a 'data mosh' Tank 
 
 
 Also, i am messing around with Kaleidoscopic effects.. 
+
+## Entry #5: January 22, 2018.
+During class I am trying to develop more concretized ideas. I feel as though I have a bunch of scraps of different ideas, but I would like to have one more developed and strong concept to work on in the next weeks. Right now my kaleidoscope project is about thinking of the camera in more of its abstract visual capabilities rather than just a function of gameplay. It then subverts the traditional functionality of camera to favor gameplay and throws the entire need for gameplay out the window -- and now it is just serving a visual purpose. 
