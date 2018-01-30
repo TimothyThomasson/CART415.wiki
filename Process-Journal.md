@@ -56,5 +56,5 @@ I think overall this will yield a more interesting project than Kaleidoscope Tan
 ## Entry #5: January 29, 2018.
 Realtime GI test
 <p align="center">
-  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/GI_test.png" width="418">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/GI_test.png" width="518">
 </p>
