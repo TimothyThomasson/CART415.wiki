@@ -51,3 +51,10 @@ I am now about 75% finished adding controls to affect the fragmentation (repeat,
 When thinking of Camera and lighting the first thing that comes to mind (and stays there) is cinema. I can't seem to breach this idea of making something more cinematic than the Kaleidoscope Tanks prototype. Therefore, I am going to take a big turn in the development of this project and build upon a new idea that came to mind. I want to create a cinema, where Tanks are watching scenes from movies involving Tanks (James Bond, Indiana Jones, Saving Private Ryan, --Tanks 1980s--). The user will be able to cycle around different camera perspectives in the cinema. I am thinking of using the Cinemachine Unity add-on to seamlessly transition between shots. My project will involve the creation of assets, but I have started and it is going quite quickly in Blender -- Don't have to be overly detailed as the theater is dark and the Tanks already have a low poly aesthetic. A big aspect of the project will be the lighting.  I want the images from the virtual movie projection to illuminate the cinema environment. This is very important in creating the proper ambiance of the movie theater. To do this i need to get a movie texture into the emission of the material? Also read something about dynamic global illumination for video texture ($85) but there is probably another method to get this effect.  
 
 I think overall this will yield a more interesting project than Kaleidoscope Tanks as it might instantiates a social political commentary regarding the kinds of content we consume -- Tanks watching tanks blow up tanks etc -- rather than just an analysis of the role the camera plays in games -- specifically its adherence to the need of creating a smooth game-play experience. 
+
+
+## Entry #5: January 29, 2018.
+Realtime GI test
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/GI_test.png" width="418">
+</p>
