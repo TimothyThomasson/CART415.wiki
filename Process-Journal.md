@@ -53,7 +53,7 @@ When thinking of Camera and lighting the first thing that comes to mind (and sta
 I think overall this will yield a more interesting project than Kaleidoscope Tanks as it might instantiates a social political commentary regarding the kinds of content we consume -- Tanks watching tanks blow up tanks etc -- rather than just an analysis of the role the camera plays in games -- specifically its adherence to the need of creating a smooth game-play experience. 
 
 
-## Entry #5: January 29, 2018.
+## Entry #6: January 29, 2018.
 Realtime GI test
 <p align="center">
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/GI_test.png" width="518">
