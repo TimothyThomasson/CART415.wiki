@@ -70,6 +70,8 @@ The biggest thing technically I wanted to accomplish in the lighting department 
 
 For the camera, I debated having the player be able to control on of the tanks, and join in as an audience member. -- I tried this out and it felt sort of gimmicky - or seemed to lose immersion or the almost "fly on the wall" ethos I was going for. I decided to also not let the player have a free flying camera -- instead only letting them choose from very carefully placed camera positions i thought looked good. 
 
+For the Final version I would like to: Fix lag issues...keeps going out of synch. Edit the video footage so that there are no humans, only tanks. Add slight camera movement mapped to the position of the mouse (subtle). Add fading at beginning with Title/ instructions. 
+
 <p align="center">
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaThree.JPG" width="818">
 </p>
