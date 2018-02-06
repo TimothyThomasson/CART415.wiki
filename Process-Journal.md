@@ -66,7 +66,7 @@ The biggest thing technically I wanted to accomplish in the lighting department 
 For the camera, I debated having the player be able to control on of the tanks, and join in as an audience member. -- I tried this out and it felt sort of gimmicky - or seemed to lose immersion or the almost "fly on the wall" ethos I was going for. I decided to also not let the player have a free flying camera -- instead only letting them choose from very carefully placed camera positions i thought looked good. 
 
 <p align="center">
-  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaThree.JPG" width="518">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaThree.JPG" width="818">
 </p>
 
 
