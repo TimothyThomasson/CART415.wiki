@@ -48,7 +48,7 @@ During class I am trying to develop more concretized ideas. I feel as though I h
 ## Entry #5: January 28, 2018.
 
 <p align="center">
-  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaleidoTanksfour.JPG" width="818">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaleidoTanksfour.JPG" width="518">
 </p>
 
 I am now about 75% finished adding controls to affect the fragmentation (repeat, offset, roll & symmetry) of the Kaleidoscopic effect in my "(Kaelido) Tanks" remix....however:  
