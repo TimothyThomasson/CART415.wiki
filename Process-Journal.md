@@ -46,6 +46,11 @@ Also, i am messing around with Kaleidoscopic effects..
 During class I am trying to develop more concretized ideas. I feel as though I have a bunch of scraps of different ideas, but I would like to have one more developed and strong concept to work on in the next weeks. Right now my kaleidoscope project is about thinking of the camera in more of its abstract visual capabilities rather than just a function of game-play. It then subverts the traditional functionality of camera to favor game-play and throws the entire need for game-play out the window -- and now it is just serving a visual purpose. 
 
 ## Entry #5: January 28, 2018.
+
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaleidoTanksfour.JPG" width="818">
+</p>
+
 I am now about 75% finished adding controls to affect the fragmentation (repeat, offset, roll & symmetry) of the Kaleidoscopic effect in my "(Kaelido) Tanks" remix....however:  
 
 When thinking of Camera and lighting the first thing that comes to mind (and stays there) is cinema. I can't seem to breach this idea of making something more cinematic than the Kaleidoscope Tanks prototype. Therefore, I am going to take a big turn in the development of this project and build upon a new idea that came to mind. I want to create a cinema, where Tanks are watching scenes from movies involving Tanks (James Bond, Indiana Jones, Saving Private Ryan, --Tanks 1980s--). The user will be able to cycle around different camera perspectives in the cinema. I am thinking of using the Cinemachine Unity add-on to seamlessly transition between shots. My project will involve the creation of assets, but I have started and it is going quite quickly in Blender -- Don't have to be overly detailed as the theater is dark and the Tanks already have a low poly aesthetic. A big aspect of the project will be the lighting.  I want the images from the virtual movie projection to illuminate the cinema environment. This is very important in creating the proper ambiance of the movie theater. To do this i need to get a movie texture into the emission of the material? Also read something about dynamic global illumination for video texture ($85) but there is probably another method to get this effect.  
