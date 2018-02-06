@@ -58,3 +58,16 @@ Realtime GI test
 <p align="center">
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/GI_test.png" width="518">
 </p>
+
+## Entry #6: February 4, 2018.
+I have now completed the full prototype of my 'Tank Cinema' game or 'Tanks watching Tanks Blow Up Tanks'. 
+The biggest thing technically I wanted to accomplish in the lighting department for this project was to fully capture the complexity of light in a cinema / movie theater environment -- specifically how the light illuminates the surroundings -- changing the colours of the objects etc. To do this i got real time global illumination to work by baking the light to all (most) of the objects and feeding the video texture into the emission property of the screen's material each frame. Also, I wanted to have volumetric light so that the beam of light from the projection was evident. I then made a flickering animation for the projection beam.  The most important / beautiful quality of light is not the light itself but how it interacts with its surroundings and objects. This is why I felt it was necessary to add a sand material to the ground of the desert -- so you can see the light as it falls in the cracks of the dunes. 
+
+For the camera, I debated having the player be able to control on of the tanks, and join in as an audience member. -- I tried this out and it felt sort of gimmicky - or seemed to lose immersion or the almost "fly on the wall" ethos I was going for. I decided to also not let the player have a free flying camera -- instead only letting them choose from very carefully placed camera positions i thought looked good. 
+
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaThree.JPG" width="518">
+</p>
+
+
+
