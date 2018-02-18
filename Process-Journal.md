@@ -80,10 +80,10 @@ For the Final version I would like to: Fix lag issues...keeps going out of sync.
 
 ## Entry #8: February 8, 2018.
 I am thinking of ideas for the sound prototype now. 
--I like the idea of having something very ambient. -- filmic
--using 3D qualities of sound in Unity. 
--use AI tanks, each with a classical sound attached - then as they  move around the sounds mix etc. 
--using the Doppler effect to an extreme - so you only hear high pitched whiz sounds
+- I like the idea of having something very ambient. -- filmic
+- using 3D qualities of sound in Unity. 
+- use AI tanks, each with a classical sound attached - then as they  move around the sounds mix etc. 
+- using the Doppler effect to an extreme - so you only hear high pitched whiz sounds
 
 
 
