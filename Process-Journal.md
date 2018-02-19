@@ -88,3 +88,7 @@ I am thinking of ideas for the sound prototype now.
 ## Entry #9: February 11, 2018.
 I have finished my rough prototype for the sound project iteration now. because of my desire to make use of Unities 3D sound capabilities I thought of an installation I saw in Edmonton a looong time ago by Janet Cardiff titled 'The 40 Part Motet'. It is composed of 40 speakers -- each playing a different male voice -- each voice harmonizes to come together to form a complex piece. The 40 speakers are arranged in an oval and you can walk around and examine the emitted sound from each one. For my prototype I wanted to put the audio listener on the shell of the tank. This creates an odd disorienting sense of sound and space as now your only way to hear is through something disconnected from the its source and always in motion -- and eventually dies. Right now, each speaker is playing the same classical song, i am thinking of ways to push it further. Each speaker will have to have its own harmony, maybe the shell moves slowly ..etc 
 
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/JanetCardiff.jpg">
+</p>
+
