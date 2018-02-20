@@ -92,6 +92,6 @@ I have finished my rough prototype for the sound project iteration now. because 
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/JanetCardiff.jpg">
 </p>
 
-## Entry #10: February 11, 2018.
+## Entry #10: February 19, 2018.
 Now having a problem where I've realized Unity only really supports one audio listener at a time... each time you shoot it only listens to the new one so the layering effect i want isn't actually being achieved. A feature people have been asking for (https://feedback.unity3d.com/suggestions/audio-audio-layers-and-multiple)
 
