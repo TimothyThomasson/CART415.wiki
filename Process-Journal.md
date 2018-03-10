@@ -95,3 +95,10 @@ I have finished my rough prototype for the sound project iteration now. because 
 ## Entry #10: February 19, 2018.
 Now having a problem where I've realized Unity only really supports one audio listener at a time... each time you shoot it only listens to the new one so the layering effect i want isn't actually being achieved. A feature people have been asking for (https://feedback.unity3d.com/suggestions/audio-audio-layers-and-multiple)
 
+
+## Entry #11: February 23, 2018.
+Purchased this add on: https://assetstore.unity.com/packages/tools/audio/split-screen-audio-23584. I am hoping I will be able to mix sounds from multiple audio listeners with this.. I am also having trouble deciding whether or not to have more classical music similar to Janet Cardiff's work or if I should reconfigure it to a more abstract soundscape with different electric / synthetic sounds. I am experimenting with sampling clips from my roommates synthesizer and downloading tracks from freesound.org etc. Maybe a combination of the original classical music mixed with an abstracted electric soundscape.
+
+## Entry #13: February 26, 2018. 
+I am now done my sound prototype -- 'The 1000 Part Motet'. I ended up using mostly electronic sounds but thought it was interesting to have a feint classic score placed at one of the speakers that is only occasionally noticeable. I struggled with thinking of how much freedom to give the player -- can they go infinitely down the corridor of speakers? if so, how will they get back? Will the camera follow them? I ended up, for the time being, adding an 'invisible barrier' to prevent the players from travelling too far down the corridor. I think this may be a temporary fix as I am not 100% satisfied by the result. I like the idea of letting players travel down to the end and shoot back in the opposite direction. Or maybe the corridor of speakers goes on infinitely.. Something seemed too static about having the camera at such a locked position. To fix this I added the handheld camera script from Unity to the camera to give it a subtle sway.  
+
