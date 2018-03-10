@@ -102,3 +102,7 @@ Purchased this add on: https://assetstore.unity.com/packages/tools/audio/split-s
 ## Entry #13: February 26, 2018. 
 I am now done my sound prototype -- 'The 1000 Part Motet'. I ended up using mostly electronic sounds but thought it was interesting to have a feint classic score placed at one of the speakers that is only occasionally noticeable. I struggled with thinking of how much freedom to give the player -- can they go infinitely down the corridor of speakers? if so, how will they get back? Will the camera follow them? I ended up, for the time being, adding an 'invisible barrier' to prevent the players from travelling too far down the corridor. I think this may be a temporary fix as I am not 100% satisfied by the result. I like the idea of letting players travel down to the end and shoot back in the opposite direction. Or maybe the corridor of speakers goes on infinitely.. Something seemed too static about having the camera at such a locked position. To fix this I added the handheld camera script from Unity to the camera to give it a subtle sway. I couldent get the 'split screen' audio add-on scripts to work... but it seems OK if the audio mixing is sort of faked -- by adjusting the levels of each speaker and distances -- this is something i have to do more of going further -- tweaking it more and more. 
 
+<p align="center">
+  <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Sound3.JPG" width="818">
+</p>
+
