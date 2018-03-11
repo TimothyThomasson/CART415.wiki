@@ -106,3 +106,12 @@ I am now done my sound prototype -- 'The 1000 Part Motet'. "Inspired by Janet Ca
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Sound3.JPG" width="818">
 </p>
 
+## Entry #14: March 2nd, 2018. 
+
+
+
+## Entry #15: March 4th, 2018. 
+
+
+
+## Entry #16: March 9th, 2018. 
