@@ -114,5 +114,6 @@ I am now thinking of Ideas for the 3D Object prototype. I like the idea of someh
 
 For this prototype I am working on displaying procedurally generated / randomized environments. I will create a large bank of free assets from the Unity store and sites like turbo squid. No objects are off limits -- characters, props etc. Initially I liked the idea of creating these room scenes that get generated and the camera pans to view each one -- like peering into an infinitely large apartment building cut in half. However, I am thinking of transitioning this idea to an infinitely large desert landscape -- and random 3D objects from this bank get placed out of view as you move around the space. Hopefully will create strange imagery placing completely unrelated models together -- also brings into question the idea of usage and appropriation with regards to using peoples work from across the internet and combining it together in an out of context and non-conventional way.
 
+## Entry #16: March 9th, 2018.
 
-## Entry #16: March 9th, 2018. 
+I haven't had a chance to work on this at all with all the assigned work i needed to get done for 3D II............................. hopefully I will manage to get some of the environments done and graphical things done so I can get help with the code on Monday and throughout the week.
