@@ -108,10 +108,11 @@ I am now done my sound prototype -- 'The 1000 Part Motet'. "Inspired by Janet Ca
 
 ## Entry #14: March 2nd, 2018. 
 
-
+I am now thinking of Ideas for the 3D Object prototype. I like the idea of somehow using very different 3D models together in the same scene together -- randomly.  Maybe we will infer narratives when two models are put next to one another.  Having a toilet next to a stop sign for instance... Right now I am using my rooms I am doing for Project Studio as a placeholder -- I dont know if Tanks will transition well to this type of environment. I am also thinking however, that it could be interesting to have an AI smashing into all the objects in the rooms.... I thought of making a film a while back in Blender where I take a tonne of different models from the internet and combine them with different pre-made animation armatures (walking, dancing, sitting, running) and trying to combine them together. So the model of the tea pot for instance would try and interpret the running animation. This possibly could also be done in Unity except procedurally -- so, randomly selecting a model and then an animation to pair it with... might be less choreographed and detailed however. 
 
 ## Entry #15: March 4th, 2018. 
 
+For this prototype I am working on displaying procedurally generated / randomized environments. I will create a large bank of free assets from the Unity store and sites like turbo squid. No objects are off limits -- characters, props etc. Initially I liked the idea of creating these room scenes that get generated and the camera pans to view each one -- like peering into an infinitely large apartment building cut in half. However, I am thinking of transitioning this idea to an infinitely large desert landscape -- and random 3D objects from this bank get placed out of view as you move around the space. Hopefully will create strange imagery placing completely unrelated models together -- also brings into question the idea of usage and appropriation with regards to using peoples work from across the internet and combining it together in an out of context and non-conventional way.
 
 
 ## Entry #16: March 9th, 2018. 
