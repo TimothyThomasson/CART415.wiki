@@ -117,3 +117,16 @@ For this prototype I am working on displaying procedurally generated / randomize
 ## Entry #16: March 9th, 2018.
 
 I haven't had a chance to work on this at all with all the assigned work i needed to get done for 3D II............................. hopefully I will manage to get some of the environments done and graphical things done so I can get help with the code on Monday and throughout the week.
+
+
+## Entry #17: March 13th, 2018.
+
+I have been working on making the domestic room-like environments but i don't think it really fits well with my other Tanks games...I am now trying to build a desert scene -- with the same concepts I was trying to do in the rooms --> appropriation, re-usage / free-usage by making a scene with random models of the internet. Hopefully a procedurally generated infinite desert scene.... 
+
+## Entry #18: March 15th, 2018.
+I have been trying to rework the environment in my sound prototype into the desert scene I want to create for this 3D prototype...however, I am getting these weird (but kind of cool) glitchy effects where it dosen't seem to be re-drawing the previous frames correctly and displaying these weird wireframe artifacts... I think it has something to do with working between my Windows laptop and the Macs at school.
+
+<p align="center">
+  <https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Screen%20Shot%202018-03-19%20at%207.45.27%20PM.png>
+</p>
+
