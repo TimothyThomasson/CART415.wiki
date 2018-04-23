@@ -134,7 +134,7 @@ I have been trying to rework the environment in my sound prototype into the dese
 I havent worked on this project much lately... I have been working with Unity non stop however doing my final project for Project Studio II. I am thinking of ways I can release Tanks games ... maybe separate or as a complete package with a menu to navigate between each game?
 
 ## Entry #20: April 2nd, 2018.
-I saw someone else's menu for their game and it inspired me to try and combine all three games together into a complete package....I like the idea of have a cool menue system / maybe designing a cool environment for the menu to exist in. 
+I saw someone else's menu for their game and it inspired me to try and combine all three games together into a complete package....I like the idea of have a menu system / maybe designing n interesting environment for the menu to exist in. 
 
 <p align="center">
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Screen%20Shot%202018-04-18%20at%208.04.07%20PM.png">
