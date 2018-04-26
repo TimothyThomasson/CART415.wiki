@@ -140,6 +140,14 @@ I saw someone else's menu for their game and it inspired me to try and combine a
   <img src="https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Screen%20Shot%202018-04-18%20at%208.04.07%20PM.png">
 </p>
 
+## Entry #21: April 9th, 2018.
+I am having loads of trouble combining all my games into one at this point. I will just work on them individually for now and work on other projects, and then last minute I will try and combine them all together into one cohesive project with a menu system ... hopefully. 
+
+## Entry #21: April 19th, 2018.
+Over this semester I have utilized Unity more than every before, both with this Tanks project and in other classes -- most notably my Project Studio class. I have always been interested in film-making as a means to tell a story and portray images and scenes in my head, and 3D computer animated film-making seems to be a a tool to prac 
+
+
+## Entry #22: April 24th CHANGE LOG
 
 
 
