@@ -114,7 +114,7 @@ I am now thinking of Ideas for the 3D Object prototype. I like the idea of someh
 
 For this prototype I am working on displaying procedurally generated / randomized environments. I will create a large bank of free assets from the Unity store and sites like turbo squid. No objects are off limits -- characters, props etc. Initially I liked the idea of creating these room scenes that get generated and the camera pans to view each one -- like peering into an infinitely large apartment building cut in half. However, I am thinking of transitioning this idea to an infinitely large desert landscape -- and random 3D objects from this bank get placed out of view as you move around the space. Hopefully will create strange imagery placing completely unrelated models together -- also brings into question the idea of usage and appropriation with regards to using peoples work from across the internet and combining it together in an out of context and non-conventional way.
 
-## Entry #16: March 9th, 2018.
+## Entry #16: March 9th, 2018. :dizzy:
 
 I haven't had a chance to work on this at all with all the assigned work i needed to get done for 3D II............................. hopefully I will manage to get some of the environments done and graphical things done so I can get help with the code on Monday and throughout the week.
 
@@ -144,10 +144,14 @@ I saw someone else's menu for their game and it inspired me to try and combine a
 I am having loads of trouble combining all my games into one at this point. I will just work on them individually for now and work on other projects, and then last minute I will try and combine them all together into one cohesive project with a menu system ... hopefully. 
 
 ## Entry #21: April 19th, 2018.
-Over this semester I have utilized Unity more than every before, both with this Tanks project and in other classes -- most notably my Project Studio class. I have always been interested in film-making as a means to tell a story and portray images and scenes in my head, and 3D computer animated film-making seems to be a a tool to prac 
+Over this semester I have utilized Unity more than every before, both with this Tanks project and in other classes -- most notably my Project Studio class. I have discovered it not only for its interactive capabilities but also as an animated film-making tool -- a real-time sandbox. I have created 3D animations using off-line/non real time renderers like Blender cycles and I always found there was something very unintuitive about meticulously creating a 3D world only for it to be rendered out into a series of images (frames) that you later composite into a film. With Unity it feels more natural -- to create a real-time alive world that you can do whatever you like in -- create an animated film, a game, and interactive art piece etc. 
 
+With this I have been researching a tonne into the graphical capabilities of Unity both in its current release and in future versions (Unity 2018). I am very interested now in pushing Unity with things like real-time global illumination. In future releases in the next few month there will be a new HD render pipeline that will handle realtime reflections and GI. This was demoed at GDC. With prospects of semi-photorealistic environments I am thinking of interesting ways to create surreal environments, animations, generative environments incorporating interaction. 
 
 ## Entry #22: April 24th CHANGE LOG
+Cinema: Longer Video / fix sound at end (as the virtual film goes on for a while the audio goes away for some reason)
+Motet: Delete invisible barrier that is straight ahead. Make the camera follow the tank so you can shoot backwards and go to the end of the speakers. 
+Objects: Add more unusual objects. Some of the objects are spawning underneath the desert floor and end up falling forever. Right now I am using mostly objects from another project so it is mostly furniture etc. so I will get more diverse objects like characters etc.
 
 
 
