@@ -149,21 +149,21 @@ Over this semester I have utilized Unity more than every before, both with this 
 With this I have been researching a tonne into the graphical capabilities of Unity both in its current release and in future versions (Unity 2018). I am very interested now in pushing Unity into detailed and higher-end visual space to give projects a very cinematic feel & 'firstness'. In future Unity releases in the next few month there will be a new HD render pipeline that will handle realtime reflections and GI. This was demoed at GDC. With prospects of semi-photorealistic environments I am thinking of interesting ways to create surreal environments, animations, and generative environments / incorporating interaction. 
 
 ## Entry #22: April 24th CHANGE LOG
-Cinema: 
--Make Video Longer and include more 'tank films'.
--Fix sound at end (as the virtual film goes on for a while the audio goes away for some reason)
--Add UI elements to explain instructions 
+Lights & Camera: 
+- Make Video Longer and include more 'tank films'.
+- Fix sound at end (as the virtual film goes on for a while the audio goes away for some reason)
+- Add UI elements to explain instructions 
 
-Motet: 
--Delete invisible barrier that is straight ahead.
--Make the camera follow the tank so you can shoot backwards and go to the end of the speakers. 
--Improved sound mixing
--More sounds added (more musical sounds)
--UI elements for instructions
+Sound: 
+- Delete invisible barrier that is straight ahead.
+- Make the camera follow the tank so you can shoot backwards and go to the end of the speakers. 
+- Improved sound mixing
+- More sounds added (more musical sounds)
+- UI elements for instructions
 
-Objects: 
+3D Objects: 
 - Add more unusual objects. 
 - fix issue where many of the objects are spawning underneath the desert floor and end up falling forever. 
--UI elements for instructions
+- UI elements for instructions
 
 
