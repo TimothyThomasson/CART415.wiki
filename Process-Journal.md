@@ -161,6 +161,7 @@ Sound:
 - More sounds added (more musical sounds)
 - UI elements for instructions
 - make sure there is actually 100 speakers so i can call it 100 part motet
+- fixed so you cant be blown up or spun out of control when you accidentally 'shoot' yourself
 
 3D Objects: 
 - Add more unusual objects. 
