@@ -161,10 +161,13 @@ Sound:
 - UI elements for instructions
 - make sure there is actually 100 speakers so i can call it 100 part motet
 - fixed so you cant be blown up or spun out of control when you accidentally 'shoot' yourself
+- spot light above tank so it is seen as a performer
+- slower tank movment
 
 3D Objects: 
 - Add more unusual objects. 
 - fix issue where many of the objects are spawning underneath the desert floor and end up falling forever. 
+- have objects spawn appropriately -- before they only were created in tightly packed clusters.
 - UI elements for instructions
 
 ## Entry #23: April 29th
