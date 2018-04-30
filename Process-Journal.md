@@ -175,12 +175,12 @@ Sound:
 
 **Title Screen:** I was very excited to create the title page / main menu because I found the idea of just going into Unity again with a completely blank canvas very creatively freeing. I didn't have a plan to create the main menu I just sort of created whatever came to mind in the moment. The music is the original song from the TANKS! tutorial only slowed down a tonne. I think the main menu ended up setting the tone that lasts throughout each iteration. 
 
-**Cinema:**
+**Cinema:** In the final version of the cinema project I fixed issues where the sound would go away after about 7 or 8 minutes. I also increased the length of the 'film' and added more clips in the montage. 
 
 
-**Motet:**
+**Motet:** After the prototype phase I was unsure what to change. I knew I wanted more sounds, and more interesting sounds so I did added quite a few. I tried playing with having the camera follow the tank but the result was underwhelming so I decided to leave it at the static position. I hesitated leaving the 'invisible barrier' down the length of speakers where you can't pass, but without it, I found people would go to far and not be able to return back. 
 
 
-**Model:**
+**Model:** From my prototype, I knew the main thing this project was missing was more interesting models. In the final version I substantially increased the amount of different models that get instantiated randomly and got stranger objects to place around the desert. When this was complete it still felt a bit static. So I made objects blow in the wind on occasion. 
 
 
