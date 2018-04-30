@@ -157,7 +157,7 @@ Lights & Camera:
 Sound: 
 - Delete invisible barrier that is straight ahead.
 - Make the camera follow the tank so you can shoot backwards and go to the end of the speakers. 
-- Improved sound mixing
+- Improved sound mixing --> esp. turning down wind sounds (from class feedback at presentation)
 - More sounds added (more musical sounds)
 - UI elements for instructions
 - make sure there is actually 100 speakers so i can call it 100 part motet
