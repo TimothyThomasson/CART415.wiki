@@ -169,9 +169,18 @@ Sound:
 - fix issue where many of the objects are spawning underneath the desert floor and end up falling forever. 
 - have objects spawn appropriately -- before they only were created in tightly packed clusters.
 - UI elements for instructions
+- some objects blow in wind like tumble weed
 
 ## Entry #23: April 29th
 
 **Title Screen:** I was very excited to create the title page / main menu because I found the idea of just going into Unity again with a completely blank canvas very creatively freeing. I didn't have a plan to create the main menu I just sort of created whatever came to mind in the moment. The music is the original song from the TANKS! tutorial only slowed down a tonne. I think the main menu ended up setting the tone that lasts throughout each iteration. 
+
+**Cinema:**
+
+
+**Motet:**
+
+
+**Model:**
 
 
