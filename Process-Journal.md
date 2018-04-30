@@ -155,8 +155,7 @@ Lights & Camera:
 - Add UI elements to explain instructions 
 
 Sound: 
-- Delete invisible barrier that is straight ahead.
-- Make the camera follow the tank so you can shoot backwards and go to the end of the speakers. 
+- Move invisible barrier that is straight ahead much further back.
 - Improved sound mixing --> esp. turning down wind sounds (from class feedback at presentation)
 - More sounds added (more musical sounds)
 - UI elements for instructions
